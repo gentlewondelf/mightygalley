@@ -13,25 +13,6 @@ void fibonacci_sum() {
     (void)acc;
 }
 
-void xor_checksum() {
-    int values[4] = {12, 7, 25, 40};
-    int checksum = 0;
-    for (int i = 0; i < 4; ++i) checksum ^= values[i];
-    (void)checksum;
-}
-
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
 void product_range() {
     int acc = 1;
     for (int i = 1; i <= 5; ++i) acc *= i;
@@ -39,15 +20,17 @@ void product_range() {
 }
 
 extern "C" int frost_delta();
-extern "C" void clever_thicket();
-extern "C" void calm_ember();
+extern "C" void hidden_bridge();
+extern "C" void eager_bridge();
+extern "C" void misty_spruce();
+extern "C" void cobalt_compass();
 
 int main() {
     fibonacci_sum();
-    xor_checksum();
-    least_multiple();
     product_range();
-    clever_thicket();
-    calm_ember();
+    hidden_bridge();
+    eager_bridge();
+    misty_spruce();
+    cobalt_compass();
     return frost_delta();
 }
